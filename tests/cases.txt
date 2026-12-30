@@ -1,0 +1,45 @@
+1. tambahin fitur export PDF di app ini, nyentuh beberapa file
+2. kadang-kadang login gagal, gatau kenapa, kayaknya di auth.ts
+3. typo di label tombol "Simpam", benerin
+4. migrasi database dari kolom name jadi first_name dan last_name
+5. gimana cara setup middleware di Next.js 15
+6. siapa aja yang manggil fungsi parseToken
+7. jelasin kenapa arsitektur cache ini didesain begini
+8. rancang dulu tipe data buat sistem booking, jangan ngoding
+9. review diff aku
+10. buktiin kalau fix tadi udah beres
+11. buatin commit message
+12. kemarin kita ngerjain apa ya
+13. aku punya ide app kasir warung masih mentah, pecah jadi fase-fase lalu kerjain satu-satu
+14. buatin PRD lengkap plus arsitektur, epic dan story buat marketplace jasa
+15. grill rencanaku sampai matang sebelum aku ngoding
+16. bikin catatan handoff buat sesi berikutnya
+17. QA menyeluruh dan cek pengaman sebelum aku rilis ke production
+18. aku mau tau gimana app desktop electron yang aku beli ini dibikin, bongkar
+19. cari di reddit sama youtube pendapat orang soal keyboard ini
+20. ini folder isinya pdf, catatan, dan screenshot, aku mau tanya-tanya isinya
+21. cocokin CV ku sama lowongan ini
+22. tulisin headline dan copy landing page yang jualan
+23. bikin video motion graphic 15 detik dari HTML buat intro produk
+24. produksi video 2 menit lengkap voice over, footage, musik, subtitle dari topik ini
+25. gambarin diagram urutan yang rapi buat slide laporan
+26. buatin diagram arsitektur interaktif dari rencana sistem ini
+27. bikin landing page portofolio yang ga keliatan buatan AI
+28. audit UI dashboard yang udah ada, tunjukin yang keliatan AI slop
+29. bikin form login di React pakai tailwind
+30. bikin worker pool di Go yang idiomatik
+31. bikin data store pemain di game roblox ku
+32. rapihin teks ini biar ga kaya AI
+33. bikin file excel rekap penjualan
+34. ponytail dong, cari solusi paling males
+35. apa bedanya TCP sama UDP
+36. bikin grafik penjualan bulanan
+37. bikin presentasi sidang skripsi
+38. aplikasi LLM ku kirim log gede banget, potong token inputnya
+39. bikin logo buat toko kopi
+40. cek update skill dong
+41. halo, apa kabar
+42. jalanin git status
+43. gabungin 3 file pdf ini jadi satu
+44. bikin laporan praktikum dalam file word (.docx)
+45. rapihin layout slide di file presentasi.pptx
